@@ -1,0 +1,10 @@
+.evCard {
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+.evCard:hover {
+  transform: translateX(3px);
+}
+.evCard:hover .cardActions {
+  opacity: 1 !important;
+  pointer-events: auto !important;
+}
